@@ -1,0 +1,286 @@
+body {
+    margin: 0%;
+}
+
+nav {
+    width: 100%;
+    height: 80px;
+    display: flex;
+    justify-content: center;
+    color: rgb(241, 170, 15);
+}
+
+.link:hover {
+    color: rgb(255, 174, 0);
+}
+
+ul {
+    list-style: none;
+}
+
+.nav-links {
+    width: 50%;
+    gap: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+
+.logo {
+    width: 20%;
+    font-size: large;
+    font-style: italic;
+}
+
+#name {
+    padding-left: 50px;
+    cursor: pointer;
+}
+
+#name:hover {
+    color: white;
+}
+
+#testbox {
+    width: 30%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#text {
+    height: 37px;
+    width: 200px;
+    border-radius: 5px 0px 0px 10px;
+    border: solid 1px rgb(255, 174, 0);
+}
+
+#butt {
+    border: rgb(255, 174, 0) 1px solid;
+    width: 80px;
+    height: 40px;
+    border-radius: 0px 10px 10px 0px;
+    color: white;
+    cursor: pointer;
+    background-color: rgb(255, 174, 0);
+}
+
+body {
+    background-image: url('image\ copy.png'); 
+    background-repeat: no-repeat; 
+    background-size: cover; 
+    background-position: center; 
+    background-attachment: fixed; 
+    min-height: 100vh; 
+}
+
+.main {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.contaent {
+    padding-top: 100px;
+    padding-left: 100px;
+    height: 100%;
+}
+
+.first {
+    width: 50%;
+    color: white;
+}
+
+#more {
+    color: rgb(255, 174, 0);
+}
+
+#join {
+    background-color: rgb(255, 174, 0);
+    align-items: center;
+    border-radius: 10px;
+    padding: 10px 40px 10px 40px;
+    border: none;
+    transition: background-color 0.3s ease; 
+    cursor: pointer;
+}
+
+#join:hover {
+    background-color: white;
+}
+
+.here {
+    border-radius: 10px;
+    color: black;
+    width: 220px; 
+    margin: 20px 0 10px 40px; 
+    height: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: white;
+}
+
+.login {
+    display: flex;
+    flex-direction: column;
+    width: 50%;
+    align-items: center;
+}
+
+.login form {
+    display: flex;
+    flex-direction: column;
+    width: 45%;
+    padding-left: 10px;
+    padding-bottom: 30px; 
+    padding-top: 15px;
+    color: white;
+    border-radius: 15px;
+    margin-top: 90px;
+    background-color: rgba(0, 0, 0, 0.65); 
+    backdrop-filter: blur(8px); 
+    gap: 15px; 
+}
+
+#pp {
+    align-items: center;
+    padding-left: 40px; 
+    display: flex;
+    flex-direction: column;
+    margin: 15px 0 0 0;
+    width: 220px;
+}
+
+.contaent h1 {
+    font-weight: 900;
+    font-size: 60px;
+    font-style: italic;
+}
+
+.icons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+}
+
+.icons i {
+    font-size: 25px;
+    color: white;
+    cursor: pointer;
+    transition: color 0.3s ease;
+}
+
+#inputt {
+    padding-left: 40px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.form-input {
+    -webkit-appearance: none !important;
+    -moz-appearance: none !important;
+    appearance: none !important;
+    background: rgba(0, 0, 0, 0.65) !important; 
+    background-color: rgba(0, 0, 0, 0.65) !important; 
+    color: white !important;
+    padding: 10px 5px;
+    width: 220px;
+    box-sizing: border-box;
+    border: none !important;   
+    border-bottom: 2px solid rgb(255, 174, 0) !important; 
+    outline: none !important;
+    box-shadow: none !important;
+    -webkit-box-shadow: none !important;
+}
+
+#button {
+    border-radius: 10px;
+    padding: 10px;
+    width: 220px;
+    background-color: rgb(255, 174, 0);
+    border: none;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease; 
+}
+
+#button:hover {
+    background-color: white;
+    color: black;
+}
+
+.icons i:hover {
+    color: rgb(255, 174, 0);
+}
+
+.form-input:-webkit-autofill,
+.form-input:-webkit-autofill:hover, 
+.form-input:-webkit-autofill:focus,
+.form-input:-webkit-autofill:active {
+    -webkit-text-fill-color: white !important;
+    -webkit-box-shadow: 0 0 0px 1000px rgba(0, 0, 0, 0.65) inset !important; 
+    box-shadow: 0 0 0px 1000px rgba(0, 0, 0, 0.65) inset !important;
+    transition: background-color 5000s ease-in-out 0s;
+}
+
+/* ==========================================================================
+   🔥 MAGIC RESPONSIVE CODE (MEDIA QUERIES) - Kujh bhi change nahi hoga baqi
+   ========================================================================== */
+
+/* 1. Tablets aur Choti Screens Ke Liye (Max-width: 968px) */
+@media (max-width: 968px) {
+    nav {
+        height: auto;
+        flex-direction: column;
+        padding: 15px 0;
+        gap: 15px;
+    }
+    .logo, .nav-links, #testbox {
+        width: 100% !important;
+        justify-content: center;
+        text-align: center;
+        padding: 0 !important;
+    }
+    .main {
+        flex-direction: column;
+        padding-bottom: 50px;
+    }
+    .first, .login {
+        width: 100% !important;
+    }
+    .contaent {
+        padding: 40px 20px !important;
+        text-align: center;
+    }
+    .login form {
+        width: 70% !important; /* Mobile aur tablet par form ko thoda khula kiya */
+        margin-top: 40px;
+    }
+}
+
+/* 2. Mobile Phones Ke Liye (Max-width: 480px) */
+@media (max-width: 480px) {
+    .nav-links {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+    .contaent h1 {
+        font-size: 38px !important; /* Heading choti screen par wrap na ho break ho kar */
+    }
+    .login form {
+        width: 90% !important; /* Pure mobile responsive screen frame */
+    }
+}
+
+
+footer{
+    display: flex;
+    justify-content: center;
+    color: white;
+}
